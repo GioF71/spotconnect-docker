@@ -13,12 +13,13 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Docker Hub README & description sync
-        uses: meeDamian/sync-readme@v1.0.6
+        uses: peter-evans/dockerhub-description@v5
         with:
-          user: ${{ secrets.DOCKER_USERNAME }}
-          pass: ${{ secrets.DOCKER_TOKEN }}
-          slug: ${{ secrets.DOCKER_USERNAME }}/spotconnect
-          readme: ./README.md
-          description: Run SpotConnect (UPnP and AirPlay mode) on docker
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_TOKEN }}
+          repository: ${{ secrets.DOCKER_USERNAME }}/spotconnect
+          readme-filepath: ./README.md
+          short-description: Run SpotConnect (UPnP and AirPlay mode) on docker
+          enable-url-completion: true
