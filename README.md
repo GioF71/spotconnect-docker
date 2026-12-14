@@ -1,14 +1,14 @@
 # spotconnect-docker
 
-A docker image for [SpotConnect](https://github.com/philippe44/SpotConnect).  
-This repository replaces the previous [airplay](https://github.com/GioF71/spotconnect-airplay-docker) and [upnp](https://github.com/GioF71/spotconnect-upnp-docker) separate variants of the project, which will be no longer updated.  
-The latest images include version [0.21.1](https://github.com/philippe44/SpotConnect/releases/tag/0.21.1).  
+A docker image for [SpotConnect](https://github.com/philippe44/SpotConnect).
+This repository replaces the previous [airplay](https://github.com/GioF71/spotconnect-airplay-docker) and [upnp](https://github.com/GioF71/spotconnect-upnp-docker) separate variants of the project, which will be no longer updated.
+The latest images include version [0.21.2](https://github.com/philippe44/SpotConnect/releases/tag/0.21.2).
 
 ## References
 
-This is based on [this project](https://github.com/philippe44/SpotConnect) by [philippe44](https://github.com/philippe44).  
-In UPnP mode (`SPOTCONNECT_MODE=upnp`), it will let you use your upnp renderers (including those created with [upmpdcli](https://github.com/GioF71/upmpdcli-docker) and [mpd](https://github.com/giof71/mpd-alsa-docker)) as Spotify Connect devices.  
-In AirPlay mode (`SPOTCONNECT_MODE=raop`), it will let you use your AirPlay renderers as Spotify Connect devices, including those that you have created using [Shairport Sync](https://github.com/mikebrady/shairport-sync).  
+This is based on [this project](https://github.com/philippe44/SpotConnect) by [philippe44](https://github.com/philippe44).
+In UPnP mode (`SPOTCONNECT_MODE=upnp`), it will let you use your upnp renderers (including those created with [upmpdcli](https://github.com/GioF71/upmpdcli-docker) and [mpd](https://github.com/giof71/mpd-alsa-docker)) as Spotify Connect devices.
+In AirPlay mode (`SPOTCONNECT_MODE=raop`), it will let you use your AirPlay renderers as Spotify Connect devices, including those that you have created using [Shairport Sync](https://github.com/mikebrady/shairport-sync).
 
 ## Links
 
@@ -27,8 +27,8 @@ docker build . -t giof71/spotconnect:latest
 
 ## Configuration
 
-Configuration is available through a set of environment variables.  
-There are currently just a few variables available to set, but more will come as soon as possible.  
+Configuration is available through a set of environment variables.
+There are currently just a few variables available to set, but more will come as soon as possible.
 
 VARIABLE|DESCRIPTION
 :---|:---
@@ -40,7 +40,7 @@ STORE_CRED_XML|Set to `yes` to store credentials in the configuration file (`-j`
 SPOTCONNECT_MODE|SpotConnect mode: `upnp` or `raop` (for AirPlay), defaults to `upnp`
 OUTPUT_CODEC|Codec for the UPnP version, see [here](https://github.com/philippe44/SpotConnect?tab=readme-ov-file#upnp), possible values [here](#output-codec-values)
 UPNP_HTTP_CONTENT_LENGTH_MODE|For UPnP mode only, see [here](https://github.com/philippe44/SpotConnect#http-content-length-and-transfer-modes), possible values [here](#http-content-length-modes-upnp-only)
-UPNP_HTTP_CACHING_MODE|Caching mode for UPnP mode only, possible values [here](#http-caching-modes-upnp-only) 
+UPNP_HTTP_CACHING_MODE|Caching mode for UPnP mode only, possible values [here](#http-caching-modes-upnp-only)
 APPLETV_PAIRING_MODE|Runs in Apple TV Pairing mode, see issue [#1](https://github.com/GioF71/spotconnect-docker/issues/1)
 CONFIG_FILE_PREFIX|Prefix for the config file, empty by default
 LOG_LEVEL_ALL|Enables log of type `all` using the provided value
@@ -83,7 +83,7 @@ From the application's own help text:
 -c mp3[:<rate>]|opus[:<rate>]|vorbis[:rate]|flc[:0..9]|wav|pcm audio format send to player (flac)
 ```
 
-So possible values include but are not limited to the following list: `flc`, `flc:5`, `wav`, `mp3`, `mp3:320`, etc.  
+So possible values include but are not limited to the following list: `flc`, `flc:5`, `wav`, `mp3`, `mp3:320`, etc.
 
 #### Output Codec values for AirPlay
 
@@ -93,7 +93,7 @@ From the application's own help text:
 -c <alac|pcm> audio format send to player (alac)
 ```
 
-So possible values are `alac` and `pcm`.  
+So possible values are `alac` and `pcm`.
 
 ### Log Level Values
 
@@ -114,8 +114,8 @@ docker run -it \
   -i /config/spotconnect-upnp-new.xml
 ```
 
-The option `--user 1000:1000` is needed if the current directory is owned by your user (use the correct uid/gid if they are not 1000 and 1000 respectively).  
-This will result in a new file named `spotconnect-upnp-new.xml` in you current directory.  
+The option `--user 1000:1000` is needed if the current directory is owned by your user (use the correct uid/gid if they are not 1000 and 1000 respectively).
+This will result in a new file named `spotconnect-upnp-new.xml` in you current directory.
 Similarly the command for the airplay version is like the following:
 
 ```text
@@ -129,12 +129,12 @@ docker run -it \
   -i /config/spotconnect-airplay-new.xml
 ```
 
-The resulting file will be of course named `spotconnect-airplay-new.xml`.  
+The resulting file will be of course named `spotconnect-airplay-new.xml`.
 You can then modify your configuration files to your needs and use them in the your compose file(s) by putting them in the `/config` volume.
 
 ## Run
 
-Simple docker-compose files below.  
+Simple docker-compose files below.
 
 ### UPnP Mode
 
@@ -184,10 +184,11 @@ services:
 
 ## Changelog
 
-The changelog of the upstream project is available [here, on the upstream repo](https://github.com/philippe44/SpotConnect/blob/master/CHANGELOG).  
+The changelog of the upstream project is available [here, on the upstream repo](https://github.com/philippe44/SpotConnect/blob/master/CHANGELOG).
 
 DATE|DESCRIPTION
 :---|:---
+2026-12-14|Bump to version [0.21.2](https://github.com/philippe44/SpotConnect/releases/tag/0.21.2)
 2026-12-13|Bump to version [0.21.1](https://github.com/philippe44/SpotConnect/releases/tag/0.21.1)
 2026-10-04|Bump to version [0.20.11](https://github.com/philippe44/SpotConnect/releases/tag/0.20.11)
 2026-09-18|Bump to version [0.20.9](https://github.com/philippe44/SpotConnect/releases/tag/0.20.9)
