@@ -2,7 +2,7 @@
 
 A docker image for [SpotConnect](https://github.com/philippe44/SpotConnect).
 This repository replaces the previous [airplay](https://github.com/GioF71/spotconnect-airplay-docker) and [upnp](https://github.com/GioF71/spotconnect-upnp-docker) separate variants of the project, which will be no longer updated.
-The latest images include version [0.21.2](https://github.com/philippe44/SpotConnect/releases/tag/0.21.2).
+The latest images include version [0.21.4](https://github.com/philippe44/SpotConnect/releases/tag/0.21.4).
 
 ## References
 
@@ -188,6 +188,7 @@ The changelog of the upstream project is available [here, on the upstream repo](
 
 DATE|DESCRIPTION
 :---|:---
+2026-12-15|Bump to version [0.21.4](https://github.com/philippe44/SpotConnect/releases/tag/0.21.4)
 2026-12-14|Bump to version [0.21.2](https://github.com/philippe44/SpotConnect/releases/tag/0.21.2)
 2026-12-13|Bump to version [0.21.1](https://github.com/philippe44/SpotConnect/releases/tag/0.21.1)
 2026-10-04|Bump to version [0.20.11](https://github.com/philippe44/SpotConnect/releases/tag/0.20.11)
