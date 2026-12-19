@@ -2,7 +2,7 @@
 
 A docker image for [SpotConnect](https://github.com/philippe44/SpotConnect).
 This repository replaces the previous [airplay](https://github.com/GioF71/spotconnect-airplay-docker) and [upnp](https://github.com/GioF71/spotconnect-upnp-docker) separate variants of the project, which will be no longer updated.
-The latest images include version [0.21.4](https://github.com/philippe44/SpotConnect/releases/tag/0.21.4).
+The latest images include the latest upstream SpotConnect release.
 
 ## References
 
@@ -188,40 +188,41 @@ The changelog of the upstream project is available [here, on the upstream repo](
 
 DATE|DESCRIPTION
 :---|:---
-2026-12-15|Bump to version [0.21.4](https://github.com/philippe44/SpotConnect/releases/tag/0.21.4)
-2026-12-14|Bump to version [0.21.2](https://github.com/philippe44/SpotConnect/releases/tag/0.21.2)
-2026-12-13|Bump to version [0.21.1](https://github.com/philippe44/SpotConnect/releases/tag/0.21.1)
-2026-10-04|Bump to version [0.20.11](https://github.com/philippe44/SpotConnect/releases/tag/0.20.11)
-2026-09-18|Bump to version [0.20.9](https://github.com/philippe44/SpotConnect/releases/tag/0.20.9)
-2026-09-14|Bump to version [0.20.8](https://github.com/philippe44/SpotConnect/releases/tag/0.20.8)
-2026-09-09|Bump to version [0.20.7](https://github.com/philippe44/SpotConnect/releases/tag/0.20.7)
-2026-09-07|Bump to version [0.20.6](https://github.com/philippe44/SpotConnect/releases/tag/0.20.6)
-2026-08-08|Bump to version [0.20.5](https://github.com/philippe44/SpotConnect/releases/tag/0.20.5)
-2026-08-06|Bump to version [0.20.4](https://github.com/philippe44/SpotConnect/releases/tag/0.20.4)
-2026-07-21|Bump to version [0.20.3](https://github.com/philippe44/SpotConnect/releases/tag/0.20.3)
-2025-12-25|Bump to version [0.20.1](https://github.com/philippe44/SpotConnect/releases/tag/0.20.1)
+2026-12-19|Bump to updated version
+2026-12-15|Bump to updated version
+2026-12-14|Bump to updated version
+2026-12-13|Bump to updated version
+2026-10-04|Bump to updated version
+2026-09-18|Bump to updated version
+2026-09-14|Bump to updated version
+2026-09-09|Bump to updated version
+2026-09-07|Bump to updated version
+2026-08-08|Bump to updated version
+2026-08-06|Bump to updated version
+2026-07-21|Bump to updated version
+2025-12-25|Bump to updated version
 2025-10-11|Build for arm/v5 instead of arm/v6
-2025-10-11|Bump to version [0.10.1](https://github.com/philippe44/SpotConnect/releases/tag/0.10.1)
+2025-10-11|Bump to updated version
 2024-09-11|Do not save credentials to xml file (`-j`) by default
 2024-09-10|Add support for http caching mode (`-A`)
 2024-09-10|Add support for http content length mode (`-g`)
 2024-09-10|Add support for output codec (`-c`)
 2024-03-11|Prefer ip over iface for the select network interface
 2024-03-09|Auto select network interface (see [#3](https://github.com/GioF71/spotconnect-docker/issues/3))
-2024-03-06|Bump to version [0.9.2](https://github.com/philippe44/SpotConnect/releases/tag/0.9.2)
+2024-03-06|Bump to updated version
 2024-01-26|Add support for log level of type `raop`
-2024-01-26|Bump to version [0.9.1](https://github.com/philippe44/SpotConnect/releases/tag/0.9.1)
-2024-01-15|Bump to version [0.9.0](https://github.com/philippe44/SpotConnect/releases/tag/0.9.0)
+2024-01-26|Bump to updated version
+2024-01-15|Bump to updated version
 2024-01-10|Add support for log levels
-2024-01-09|Bump to version [0.8.6](https://github.com/philippe44/SpotConnect/releases/tag/0.8.6)
-2023-12-27|Bump to version [0.8.5](https://github.com/philippe44/SpotConnect/releases/tag/0.8.5)
-2023-12-26|Bump to version [0.8.4](https://github.com/philippe44/SpotConnect/releases/tag/0.8.4)
-2023-12-18|Bump to version [0.8.3](https://github.com/philippe44/SpotConnect/releases/tag/0.8.3)
-2023-12-17|Bump to version [0.8.1](https://github.com/philippe44/SpotConnect/releases/tag/0.8.1)
+2024-01-09|Bump to updated version
+2023-12-27|Bump to updated version
+2023-12-26|Bump to updated version
+2023-12-18|Bump to updated version
+2023-12-17|Bump to updated version
 2023-12-13|Support AppleTv Pairing mode (see [#1](https://github.com/GioF71/spotconnect-docker/issues/1))
-2023-12-13|Bump to version [0.8.0](https://github.com/philippe44/SpotConnect/releases/tag/0.8.0)
-2023-12-07|Bump to version [0.7.0](https://github.com/philippe44/SpotConnect/releases/tag/0.7.0)
-2023-12-05|Bump to version [0.6.2](https://github.com/philippe44/SpotConnect/releases/tag/0.6.2)
-2023-12-02|Bump to version [0.6.1](https://github.com/philippe44/SpotConnect/releases/tag/0.6.1)
-2023-11-28|Bump to version [0.6.0](https://github.com/philippe44/SpotConnect/releases/tag/0.6.0)
+2023-12-13|Bump to updated version
+2023-12-07|Bump to updated version
+2023-12-05|Bump to updated version
+2023-12-02|Bump to updated version
+2023-11-28|Bump to updated version
 2023-11-23|First working release
